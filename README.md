@@ -90,18 +90,6 @@ When I'm not coding, you'll find me:
 
 ---
 
-## 📊 GitHub Stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=PankajBhor&show_icons=true&theme=tokyonight" alt="Pankaj's GitHub Stats"/>
-</p>
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PankajBhor&layout=compact&theme=tokyonight" alt="Top Languages"/>
-</p>
-
----
-
 Thanks for visiting my profile! 😊
 
 Feel free to explore my repositories and connect with me for collaboration and technical discussions.
